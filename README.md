@@ -85,14 +85,13 @@ git push -u origin main
 Confirm `.env` is not shown as a staged file before committing. Create the empty GitHub repository first; do not add a README or license there if this project already has its own.
 
 ## 9. Deploy on Render
-1. In Render, choose **New + > Web Service** and connect the GitHub repository.
-2. Select the Python runtime.
-3. Use build command: `python -m pip install -r requirements.txt`
-4. Use start command: `streamlit run app.py --server.address 0.0.0.0 --server.port $PORT`
-5. In the Render service's Environment settings, add `GROQ_API_KEY` with your real key. Optionally add `GROQ_MODEL` with value `llama-3.3-70b-versatile`.
-6. Deploy, check the build and runtime logs, then open the service URL and test the app.
+1. Push `render.yaml` to the GitHub repository.
+2. In Render, choose **New + > Blueprint** and connect the repository.
+3. Review the `smartbank-ai` service. The Blueprint selects Render's free plan and reads the Python version from `.python-version`.
+4. Enter your real `GROQ_API_KEY` when prompted by Render. The key is intentionally not stored in `render.yaml`; `GROQ_MODEL` defaults to `llama-3.3-70b-versatile`.
+5. Apply the Blueprint, check the build and runtime logs, then open the service URL and test the app.
 
-Note: Render's local filesystem may be ephemeral. ChromaDB contents created at runtime may be lost on redeploy/restart unless you configure persistent storage. For a demo, upload/index your policy after deployment or use persistent storage.
+Note: The free plan has 512 MB of memory, which may be insufficient when PyTorch and Sentence Transformers load the embedding model; upgrade the service plan if it runs out of memory. Render's local filesystem may be ephemeral. ChromaDB contents created at runtime may be lost on redeploy/restart unless you configure persistent storage. For a demo, upload/index your policy after deployment or use persistent storage.
 
 ## Project structure
 ```text
@@ -102,6 +101,7 @@ SmartBank_AI/
 ├── data_tools.py
 ├── rag_engine.py
 ├── requirements.txt
+├── render.yaml
 ├── .env.example
 ├── .gitignore
 ├── README.md
