@@ -1,0 +1,5 @@
+loan_id,loan_type,min_amount_inr,max_amount_inr,annual_interest_rate_percent,max_tenure_months,minimum_monthly_income_inr
+PL01,Personal Loan,50000,1000000,12.5,60,25000
+HL01,Home Loan,500000,10000000,8.5,240,40000
+AL01,Auto Loan,100000,2500000,9.2,84,30000
+EL01,Education Loan,50000,3000000,7.8,120,20000

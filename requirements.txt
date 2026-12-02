@@ -1,0 +1,12 @@
+streamlit>=1.39
+pandas>=2.2
+numpy>=1.26
+python-dotenv>=1.0
+groq>=0.11
+langgraph>=0.2
+langchain-core>=0.3
+langchain-chroma>=0.1
+langchain-huggingface>=0.1
+langchain-text-splitters>=0.3
+sentence-transformers>=3.0
+pypdf>=5.0

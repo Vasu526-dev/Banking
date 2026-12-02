@@ -1,0 +1,23 @@
+SMARTBANK DEMONSTRATION BANKING POLICY
+Version: 1.0 | For educational demonstration only
+
+1. Savings Accounts
+A savings account is designed for personal deposits and withdrawals. The illustrative minimum average monthly balance for this demo is INR 5,000. Actual requirements vary by bank and account variant.
+
+2. Debit Card Block
+If a customer suspects a lost or stolen debit card, they should immediately use the bank's official app or verified customer-care channel to block the card. Never share a PIN, CVV, OTP, password, or full card number with anyone. This demo cannot block cards or access a real bank.
+
+3. Personal Loans
+The demo personal-loan product has an illustrative annual interest rate of 12.5%, tenure up to 60 months, and minimum monthly income guideline of INR 25,000. Eligibility shown by this application is a simplified educational estimate only. A real lender considers credit history, existing obligations, verification, policy, and applicable law.
+
+4. Home Loans
+The demo home-loan product has an illustrative annual interest rate of 8.5%, tenure up to 240 months, and minimum monthly income guideline of INR 40,000. Rates and terms are fictional examples and not an offer.
+
+5. Suspicious Transactions
+Customers should promptly contact their bank through verified official channels if they notice an unrecognized transaction. Do not rely on this demo's simple rule-based flags as proof of fraud.
+
+6. Privacy and Security
+Never disclose passwords, PINs, CVVs, OTPs, or complete payment-card details in a chatbot. This application uses synthetic sample records only. Do not upload real customer or account data.
+
+7. Disclaimers
+All customer names, balances, transactions, and product terms in this project are fictional. This project is not a banking system, financial advice, credit decision engine, fraud certification, or payment service.
